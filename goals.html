@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+  <title>JJFC!</title>
+  <style>
+  body {
+    background: linear-gradient(135deg, #ffe1ed 0%, #FFFFFF 100%);
+    font-family: 'Brush Script MT', 'cursive';
+    background-image: url('https://i.pinimg.com/736x/34/9c/29/349c29232f2ddf8f57bfdc7063f2f7be.jpg');
+    background-repeat: repeat;   
+    background-size: auto;       
+  }
+  .hero-section {
+    background-size: cover;
+    color: #c33c69;
+    padding: 100px 0;
+    text-align: center;
+  }
+  .card-custom {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px #ff113d;
+    transition: transform 0.3s;
+  }
+  .card-custom:hover {
+    transform: translateY(-10px);
+  }
+  .footer {
+    background-color: #ecbad0;
+    color: #fdfdfd;
+    padding: 20px 0;
+    text-align: center;
+  }
+  .navbar {
+    background-color: #ecbad0 !important;
+  } 
+</style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <a class="navbar-brand" href="#">TJG</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" 
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav mr-auto">
+  <li class="nav-item active">
+    <a class="nav-link" href="index.html">Home <span class="sr-only">(current)</span></a>
+  </li>
+
+    <li class="nav-item">
+        <a class="nav-link" href="goals.html">Goals</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="music.html">Playlist</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="hobbies.html">Life on dnd</a>
+      </li>
+    </ul>
+
+      <form class="form-inline my-2 my-lg-0">
+        <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search">
+        <button class="btn btn-outline-light my-2 my-sm-0" type="submit">Search</button>
+      </form>
+    </div>
+  </nav>
+  <section class="hero-section">
+    <div class="container">
+      <h1 class="display-4">My Blueprint</h1>
+      <p class="lead">"Unlocking the final boss stats."</p>
+    </div>
+  </section>
+  <div class="container my-5">
+    <div class="row">
+      <div class="col-md-4">
+        <div class="card card-custom">
+          <img src="https://i.pinimg.com/736x/3f/c0/76/3fc0764b4e476a7439705b304cc7b482.jpg" class="card-img-top" alt="List">
+          <div class="card-body">
+            <h5 class="card-title">TRAVEL</h5>
+            <p class="card-text">‧₊˚Making the whole world my hometown.‧₊˚</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card card-custom">
+          <img src="https://i.pinimg.com/736x/c6/87/cd/c687cde62b1789f408928b7b9b995ce3.jpg" class="card-img-top" alt="List">
+          <div class="card-body">
+            <h5 class="card-title">CARS</h5>
+            <p class="card-text">‧₊˚Fuel in my veins, cars on my mind.‧₊˚</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card card-custom">
+          <img src="https://i.pinimg.com/736x/fb/56/08/fb56081dee4da122c0bb826d33cc1a0f.jpg" class="card-img-top" alt="List">
+          <div class="card-body">
+            <h5 class="card-title">MONEY</h5>
+            <p class="card-text">‧₊˚Secure the bag, then the future.‧₊˚</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 JJFC.</p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" crossorigin="anonymous"></script>
+
+  <script>
+    document.querySelectorAll('a.nav-link[href="index.html"]').forEach(link => {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        window.location.href = "index.html";
+      });
+    });
+
+    document.querySelectorAll('a.navbar-brand').forEach(logo => {
+      logo.addEventListener('click', function(e) {
+        e.preventDefault();
+        window.location.href = "index.html";
+      });
+    });
+
+    document.querySelector('form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const query = document.querySelector('input[type="search"]').value.toLowerCase().trim();
+
+      if (query.includes("goals")) {
+        window.location.href = "goals.html";
+      } else if (query.includes("playlist")) {
+        window.location.href = "music.html";
+      } else if (query.includes("life on")) {
+        window.location.href = "hobbies.html";
+      } else if (query.includes("home")) {
+        window.location.href = "index.html";
+      } else {
+        alert("No matching page found. Try: goals, music, hobbies, contact, or home.");
+      }
+    });
+  </script>
+</body>
+</html>
+
+
+
